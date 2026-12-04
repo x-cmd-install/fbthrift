@@ -2,15 +2,15 @@ about:
   description: "Meta's Thrift implementation: cross-language serialization and high-performance async RPC"
   license: Apache-2.0
   homepage: 
-  head: c0e8b04
+  head: 68effcf
   archived: false
   latestVersion: "v2020.08.24.00"
   latestRelease: "v2020.08.24.00"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T23:38:46Z
+  collectedAt: 2026-12-04T01:57:14Z
 timeline:
   created: 2013-07-02
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-04
   lastVersion: 2020-08-28
   lastRelease: 2020-08-28
   lastPrerelease: 
@@ -19,31 +19,31 @@ popularity:
   watcher: 182
   fork: 652
   release: 2
-  contributor: 802
+  contributor: 803
   pullRequest: 304
   issue: 393
 language:
-  C++: 27481569
+  C++: 27340352
   Java: 4632556
-  Python: 4518250
-  Thrift: 3768066
-  Rust: 1338095
-  Hack: 1185925
+  Python: 4520470
+  Thrift: 3770294
+  Rust: 1338151
+  Hack: 1294425
   Go: 926262
   Cython: 864175
-  CMake: 325172
+  CMake: 325179
   C#: 185507
   Swift: 103164
   Shell: 31136
-  C: 19240
+  C: 19968
   Emacs Lisp: 11264
-  Jinja: 4921
+  Jinja: 5761
   Vim Script: 3004
   Dockerfile: 305
-totalBytes: 45398611
+totalBytes: 45371973
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 0
     mergedPR: 0
     openPR: 0
@@ -51,7 +51,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 0
     mergedPR: 0
     openPR: 0
@@ -59,7 +59,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 0
     mergedPR: 0
     openPR: 0
@@ -67,7 +67,7 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 0
     mergedPR: 0
     openPR: 0
@@ -75,7 +75,7 @@ recent:
     openIssue: 0
     commit: 0
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 0
     mergedPR: 0
     openPR: 0
@@ -83,7 +83,7 @@ recent:
     openIssue: 0
     commit: 0
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 0
     mergedPR: 0
     openPR: 0
@@ -96,31 +96,31 @@ total:
   openPR: 7
   closedIssue: 348
   openIssue: 45
-  commit: 37418
+  commit: 37476
 ---
 path: /home/runner/.x-repo/github.com/facebook/fbthrift
-collectedAt: 2026-12-02T23:39:33Z
+collectedAt: 2026-12-04T01:57:58Z
 loc:
   Cpp:
-    code: 468599
-    comments: 52988
-    blanks: 71057
-    files: 1690
+    code: 468071
+    comments: 52941
+    blanks: 70863
+    files: 1685
   Java:
-    code: 380789
-    comments: 33821
-    blanks: 60927
+    code: 381750
+    comments: 33835
+    blanks: 61187
     files: 1779
   Python:
-    code: 351593
+    code: 351649
     comments: 23305
-    blanks: 60115
+    blanks: 60120
     files: 1634
   CHeader:
-    code: 213804
-    comments: 62556
-    blanks: 44076
-    files: 1584
+    code: 212207
+    comments: 62300
+    blanks: 43740
+    files: 1578
   Rust:
     code: 193549
     comments: 5661
@@ -137,15 +137,15 @@ loc:
     blanks: 23100
     files: 1006
   Thrift:
-    code: 105144
-    comments: 14832
-    blanks: 8253
-    files: 652
+    code: 105234
+    comments: 14879
+    blanks: 8268
+    files: 655
   Php:
-    code: 27836
-    comments: 5651
-    blanks: 3950
-    files: 180
+    code: 30534
+    comments: 6085
+    blanks: 4209
+    files: 190
   Json:
     code: 16349
     comments: 0
@@ -176,16 +176,16 @@ loc:
     comments: 43
     blanks: 183
     files: 4
+  Yaml:
+    code: 699
+    comments: 35
+    blanks: 116
+    files: 7
   Sh:
     code: 588
     comments: 171
     blanks: 145
     files: 5
-  Yaml:
-    code: 565
-    comments: 30
-    blanks: 97
-    files: 6
   Xml:
     code: 537
     comments: 36
@@ -207,9 +207,9 @@ loc:
     blanks: 25
     files: 1
   Jinja2:
-    code: 152
+    code: 165
     comments: 0
-    blanks: 23
+    blanks: 24
     files: 1
   Autoconf:
     code: 116
@@ -243,8 +243,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 13520
-    blanks: 4874
+    comments: 13551
+    blanks: 4886
     files: 82
   Text:
     code: 0
@@ -257,10 +257,10 @@ loc:
     blanks: 0
     files: 1
 total:
-  code: 2051597
-  comments: 239214
-  blanks: 330596
-  files: 9815
+  code: 2053424
+  comments: 239442
+  blanks: 330637
+  files: 9818
 ---
 date: "2026-11-30"
 repo:
