@@ -14,14 +14,14 @@ x install fbthrift
 
 ## Code insight
 
-Total: **2,049,331** lines of code across **7253** files in the top 5 languages.
+Total: **2,051,158** lines of code across **7242** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 468,599 | 52,988 | 71,057 | 1690 |
-| Java | 380,789 | 33,821 | 60,927 | 1779 |
-| Python | 351,593 | 23,305 | 60,115 | 1634 |
-| CHeader | 213,804 | 62,556 | 44,076 | 1584 |
+| Cpp | 468,071 | 52,941 | 70,863 | 1685 |
+| Java | 381,750 | 33,835 | 61,187 | 1779 |
+| Python | 351,649 | 23,305 | 60,120 | 1634 |
+| CHeader | 212,207 | 62,300 | 43,740 | 1578 |
 | Rust | 193,549 | 5,661 | 24,078 | 566 |
 
 ## OpenSSF Scorecard
@@ -42,26 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2020.08.24.00` (2020-08-28)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-04
 
 ## Popularity
 
-- **Stars**: 2,705 · **Forks**: 652 · **Open issues**: 393 · **Contributors**: 802
+- **Stars**: 2,705 · **Forks**: 652 · **Open issues**: 393 · **Contributors**: 803
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 22 · **Open PRs**: 7 · **Closed issues**: 348 · **Open issues**: 45 · **Commits**: 37418
+- **Releases**: 2 · **Merged PRs**: 22 · **Open PRs**: 7 · **Closed issues**: 348 · **Open issues**: 45 · **Commits**: 37476
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-07 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-14 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for fbthrift lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:39:56Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:58:19Z._
