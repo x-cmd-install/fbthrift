@@ -1,3 +1,10 @@
+- repo: homebrew
+  srcname: fbthrift
+  visiblename: fbthrift
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Facebook's branch of Apache Thrift, including a new C++ server
 - repo: aosc
   srcname: app-network/fbthrift
   binname: fbthrift
@@ -48,40 +55,6 @@
   summary: Facebook's branch of Apache Thrift, including a new C++ server
   licenses:
     - ASL 2.0
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: updates
-  srcname: fbthrift
-  binnames:
-    - fbthrift
-    - fbthrift-devel
-    - fbthrift-debuginfo
-    - fbthrift-debugsource
-  visiblename: fbthrift
-  version: 2023.10.16.00
-  origversion: 2023.10.16.00-1.fc39
-  status: outdated
-  summary: Facebook's branch of Apache Thrift, including a new C++ server
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: fbthrift
-  binnames:
-    - fbthrift
-    - fbthrift-devel
-    - fbthrift-debuginfo
-    - fbthrift-debugsource
-  visiblename: fbthrift
-  version: 2023.07.03.00
-  origversion: 2023.07.03.00-2.fc39
-  status: legacy
-  summary: Facebook's branch of Apache Thrift, including a new C++ server
-  licenses:
-    - Apache-2.0
   categories:
     - Unspecified
 - repo: fedora_40
@@ -189,16 +162,9 @@
 - repo: homebrew
   srcname: fbthrift
   visiblename: fbthrift
-  version: 2026.11.23.00
+  version: 2026.11.30.00
   origversion: null
   status: newest
-  summary: Facebook's branch of Apache Thrift, including a new C++ server
-- repo: homebrew
-  srcname: fbthrift
-  visiblename: fbthrift
-  version: HEAD
-  origversion: null
-  status: rolling
   summary: Facebook's branch of Apache Thrift, including a new C++ server
 - repo: liguros_stable
   srcname: dev-cpp/fbthrift
@@ -329,6 +295,21 @@
   srcname: fbthrift
   visiblename: fbthrift
   version: 2026.01.19.00
+  origversion: null
+  status: outdated
+  summary: Facebook's branch of Apache Thrift
+  maintainers:
+    - pierre@pierre.is
+    - nixpkgs@kylesferrazza.com
+    - nixpkgs@emily.moe
+    - techknowlogick@gitea.com
+    - lf-@github
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: fbthrift
+  visiblename: fbthrift
+  version: 2026.07.27.00
   origversion: null
   status: outdated
   summary: Facebook's branch of Apache Thrift
