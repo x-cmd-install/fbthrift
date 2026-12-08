@@ -14,14 +14,14 @@ x install fbthrift
 
 ## Code insight
 
-Total: **2,053,359** lines of code across **7248** files in the top 5 languages.
+Total: **2,055,997** lines of code across **7250** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 470,697 | 53,055 | 71,156 | 1689 |
-| Java | 381,047 | 33,852 | 60,985 | 1779 |
-| Python | 351,688 | 23,305 | 60,121 | 1634 |
-| CHeader | 212,437 | 62,393 | 43,755 | 1580 |
+| Cpp | 472,133 | 52,989 | 71,312 | 1689 |
+| Java | 381,275 | 33,852 | 60,985 | 1779 |
+| Python | 352,367 | 23,455 | 60,278 | 1634 |
+| CHeader | 212,670 | 62,403 | 43,806 | 1582 |
 | Rust | 193,555 | 5,661 | 24,078 | 566 |
 
 ## OpenSSF Scorecard
@@ -42,35 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2020.08.24.00` (2020-08-28)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-08
 
 ## Popularity
 
-- **Stars**: 2,705 · **Forks**: 651 · **Open issues**: 393 · **Contributors**: 803
+- **Stars**: 2,706 · **Forks**: 651 · **Open issues**: 393 · **Contributors**: 804
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 22 · **Open PRs**: 7 · **Closed issues**: 348 · **Open issues**: 45 · **Commits**: 37521
+- **Releases**: 2 · **Merged PRs**: 22 · **Open PRs**: 10 · **Closed issues**: 348 · **Open issues**: 45 · **Commits**: 37590
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-
-## Distribution status
-
-Reported by **37** distros on [repology.org](https://repology.org/project/fbthrift). **1** are ✅ on the latest upstream release, **21** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `2026.07.27.00` | ⚠️ outdated |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-18 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -81,4 +72,4 @@ Install metadata for fbthrift lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:02:01Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:14:50Z._
