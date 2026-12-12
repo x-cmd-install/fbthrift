@@ -123,9 +123,9 @@
   srcname: devel/fbthrift
   binname: fbthrift
   visiblename: devel/fbthrift
-  version: 2026.10.26.00
-  origversion: 2026.10.26.00_1
-  status: outdated
+  version: 2026.12.07.00
+  origversion: null
+  status: newest
   summary: Facebook's branch of Apache Thrift, including a new C++ server
   maintainers:
     - yuri@freebsd.org
@@ -162,7 +162,7 @@
 - repo: homebrew
   srcname: fbthrift
   visiblename: fbthrift
-  version: 2026.11.30.00
+  version: 2026.12.07.00
   origversion: null
   status: newest
   summary: Facebook's branch of Apache Thrift, including a new C++ server
