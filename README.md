@@ -14,15 +14,15 @@ x install fbthrift
 
 ## Code insight
 
-Total: **2,166,019** lines of code across **7426** files in the top 5 languages.
+Total: **2,166,205** lines of code across **7428** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 490,672 | 54,729 | 73,620 | 1730 |
+| Cpp | 490,810 | 54,747 | 73,639 | 1731 |
 | Java | 381,295 | 33,852 | 60,989 | 1779 |
 | Python | 353,499 | 23,570 | 60,473 | 1637 |
 | Rust | 255,100 | 7,946 | 31,816 | 671 |
-| CHeader | 217,532 | 63,621 | 44,498 | 1609 |
+| CHeader | 217,576 | 63,644 | 44,509 | 1610 |
 
 ## OpenSSF Scorecard
 
@@ -50,18 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 22 · **Open PRs**: 16 · **Closed issues**: 349 · **Open issues**: 44 · **Commits**: 38167
+- **Releases**: 2 · **Merged PRs**: 22 · **Open PRs**: 16 · **Closed issues**: 349 · **Open issues**: 44 · **Commits**: 38171
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-28 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-04 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for fbthrift lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:27:56Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:33:26Z._
