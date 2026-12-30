@@ -26,7 +26,7 @@ Total: **2,166,205** lines of code across **7428** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6.6 / 10**
+Overall score: **7.3 / 10**
 
 Lowest-scoring checks:
 
@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,709 · **Forks**: 652 · **Open issues**: 393 · **Contributors**: 808
+- **Stars**: 2,709 · **Forks**: 652 · **Open issues**: 393 · **Contributors**: 806
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 22 · **Open PRs**: 18 · **Closed issues**: 349 · **Open issues**: 44 · **Commits**: 38171
+- **Releases**: 2 · **Merged PRs**: 22 · **Open PRs**: 19 · **Closed issues**: 349 · **Open issues**: 44 · **Commits**: 38171
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-08 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-09 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for fbthrift lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:28:30Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:54:39Z._
