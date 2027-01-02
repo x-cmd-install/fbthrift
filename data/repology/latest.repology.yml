@@ -138,6 +138,15 @@
     - Apache-2.0
   categories:
     - dev-cpp
+- repo: xrepo
+  srcname: fbthrift
+  visiblename: fbthrift
+  version: 2024.06.10
+  origversion: null
+  status: legacy
+  summary: Facebook's branch of Apache Thrift, including a new C++ server.
+  licenses:
+    - Apache-2.0
 - repo: gentoo
   srcname: dev-cpp/fbthrift
   visiblename: dev-cpp/fbthrift
@@ -336,6 +345,30 @@
     - lf-@github
   licenses:
     - Apache-2.0
+- repo: vaur
+  srcname: fbthrift
+  binname: fbthrift
+  visiblename: fbthrift
+  version: 2025.10.27.00
+  origversion: 2025.10.27.00-1
+  status: outdated
+  summary: Facebook's branch of Apache Thrift, including a new C++ server
+  maintainers:
+    - cyyynthia@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: fbthrift-git
+  binname: fbthrift-git
+  visiblename: fbthrift-git
+  version: 2025.06.02.00
+  origversion: 2025.06.02.00+r29551+g4241e985d-1
+  status: rolling
+  summary: Facebook's branch of Apache Thrift, including a new C++ server
+  maintainers:
+    - envolution@aur
+  licenses:
+    - Apache-2.0
 - repo: vcpkg
   srcname: fbthrift
   visiblename: fbthrift
@@ -383,15 +416,6 @@
   srcname: fbthrift
   visiblename: fbthrift
   version: 2024.04.01
-  origversion: null
-  status: legacy
-  summary: Facebook's branch of Apache Thrift, including a new C++ server.
-  licenses:
-    - Apache-2.0
-- repo: xrepo
-  srcname: fbthrift
-  visiblename: fbthrift
-  version: 2024.06.10
   origversion: null
   status: legacy
   summary: Facebook's branch of Apache Thrift, including a new C++ server.
